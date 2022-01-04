@@ -26,3 +26,7 @@ To give feedback, you can:
 * DM me on [Twitter](https://twitter.com/melaniersumner)
 * email me (melsumner@fastmail.com)
 * DM me on the [Ember Discord Server](https://discord.gg/emberjs) (melsumner)
+
+
+Note: I am keeping a log that tracks where I have requested feedback, but I will not list any individuals unless explicit permission has been granted to appear on the log, in order to respect individual privacy. It is, however, my dearest hope that folks will desire to give input on this and be listed. I think the more we (the web community at large) are able to do publicly and together, the better chance we have at improved outcomes.
+
