@@ -1,0 +1,1 @@
+If you have any questions, suggestions, or concerns, please [file an issue](https://github.com/Verified-Tech-Teachers/vtt-website/issues), or email melsumner@fastmail.com if you do not have a GitHub account.
